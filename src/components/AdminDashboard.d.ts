@@ -1,4 +1,4 @@
 declare module "@/components/AdminDashboard" {
-  const Component: React.ComponentType;
+  const Component: () => JSX.Element;
   export default Component;
 }
