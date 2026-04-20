@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import AdminDashboard from "@/components/AdminDashboard.jsx";
+// @ts-expect-error - JSX component without explicit prop types
+import AdminDashboard from "@/components/AdminDashboard";
 
 export const Route = createFileRoute("/")({
   component: AdminDashboard,
